@@ -1,0 +1,66 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #1e1b4b;
+  color: #f1f5f9;
+  margin: 0;
+  padding: 1rem;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.8rem;
+  background: #312e81;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+label.check {
+  flex-direction: row;
+  align-items: center;
+}
+
+input, select, button {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: #a78bfa;
+  color: #1e1b4b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+#estado.error {
+  color: #fca5a5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #4c1d95;
+  text-align: center;
+}

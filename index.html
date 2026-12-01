@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Registro del Sueño</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Mi Registro del Sueño</h1>
+
+    <form id="formSueno">
+      <label>Alias (no uses tu nombre real)
+        <input type="text" id="alias" maxlength="20" required>
+      </label>
+
+      <label>Fecha
+        <input type="date" id="fecha" required>
+      </label>
+
+      <label>Hora en que me dormí
+        <input type="time" id="horaDormir" required>
+      </label>
+
+      <label>Hora en que desperté
+        <input type="time" id="horaDespertar" required>
+      </label>
+
+      <label>Calidad del sueño (1 = muy mala, 5 = excelente)
+        <input type="number" id="calidad" min="1" max="5" required>
+      </label>
+
+      <label>¿Cómo me sentí al despertar?
+        <select id="estadoAnimo">
+          <option value="Descansado">Descansado(a)</option>
+          <option value="Normal">Normal</option>
+          <option value="Cansado">Cansado(a)</option>
+          <option value="Irritable">Irritable</option>
+        </select>
+      </label>
+
+      <label class="check">
+        <input type="checkbox" id="usoPantallas">
+        Usé celular o pantallas 30 minutos antes de dormir
+      </label>
+
+      <button type="submit" id="btnGuardar">Guardar registro</button>
+    </form>
+
+    <p id="estado"></p>
+
+    <section id="resumen"></section>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Alias</th>
+          <th>Fecha</th>
+          <th>Horario</th>
+          <th>Horas</th>
+          <th>Calidad</th>
+          <th>Ánimo</th>
+          <th>Pantallas</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="tablaRegistros"></tbody>
+    </table>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
